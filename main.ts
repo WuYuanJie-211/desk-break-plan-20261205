@@ -6,7 +6,7 @@ import * as fs from "node:fs";
 // half-circles only, never a full neck circle.
 const entry = [
   "Seven-Day Desk-Break Plan \u2014 5 min a day, no equipment.",
-  "Do it mid-morning or mid-afternoon. Move gently; stop any move that hurts.",
+  "Every day: gaze far away 20s, slow breaths x4. Move gently; stop any move that hurts.",
   "D1 Neck 3 min: ear to shoulder 15s each side; slow half-circles chin-to-shoulder 3 per side; gaze far away 30s. Never a full circle.",
   "D2 Wrists 3 min: palms together 20s; backs together 20s; wrist circles 10 each way; spread fingers 10 times.",
   "D3 Upper back 4 min: seated twist 30s each side; shoulder rolls 10 each way; squeeze shoulder blades 5s x10.",
